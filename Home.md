@@ -1,4 +1,2 @@
 
-`public static void mian(String[] args){
-
-}`
+`public static void mian(String[] args){}`
